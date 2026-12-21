@@ -3,3 +3,4 @@ results/
 reference/
 .venv*
 sanity_check/
+.ipynb_checkpoints/
